@@ -1,6 +1,49 @@
 {
   "version": 1,
-  "beans": [],
+  "beans": [
+    {
+      "id": "b780505774",
+      "name": "Sumatra Anaerobic Washed Bebesen Aulia",
+      "country": "Indonesia",
+      "region": "Sumatra",
+      "variety": [],
+      "processing": "Anaerobic Washed",
+      "roasterName": "Ross",
+      "roastLevel": "Medium",
+      "flavorNotes": [
+        "Cocoa",
+        "Citrus (at lighter roasts)"
+      ],
+      "userRating": null,
+      "tastingNotes": "",
+      "notes": "",
+      "farm": "",
+      "altitude": "",
+      "harvestYear": "",
+      "purchaseDate": null,
+      "priceAmount": null,
+      "priceCurrency": "",
+      "weightGrams": null,
+      "purchaseSource": "",
+      "cuppingScore": null,
+      "acidity": "",
+      "bodyDesc": "",
+      "sweetness": "",
+      "aftertaste": "",
+      "recommendedBrew": [],
+      "certifications": [],
+      "isDecaf": false,
+      "moisturePercent": null,
+      "waterActivity": null,
+      "density": null,
+      "screenSize": null,
+      "defectCount": null,
+      "adjustmentGrams": null,
+      "hasPhoto": false,
+      "createdAt": "2026-12-03T03:49:40.505Z",
+      "updatedAt": "2026-12-03T03:49:40.505Z"
+    }
+  ],
   "profiles": [],
   "logs": []
 }
