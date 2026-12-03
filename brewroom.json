@@ -3149,7 +3149,7 @@
       "date": "2026-12-02T00:25",
       "logNumber": 158,
       "dir": "roasts/0158",
-      "beanId": null,
+      "beanId": "b780505774",
       "profileId": "p9195650",
       "files": [
         "log0158.klog"
@@ -6218,7 +6218,8 @@
       },
       "shareId": null,
       "nlogExtras": null,
-      "_parsedV3": true
+      "_parsedV3": true,
+      "roastWeightGrams": null
     }
   ]
 }
