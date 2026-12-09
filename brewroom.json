@@ -132,7 +132,7 @@
       "date": "2026-12-06T19:36",
       "logNumber": 160,
       "dir": "roasts/0160",
-      "beanId": null,
+      "beanId": "b780505774",
       "profileId": "p3494130",
       "files": [
         "log0160.klog"
@@ -151,7 +151,7 @@
         "devPercent": 18.7
       },
       "rating": null,
-      "notes": "",
+      "notes": "Espresso after 2 days rest: Approx 2:1 ratio (36.1:18g) Light body, playful acidity",
       "tag": "",
       "unit": "C",
       "roastLength": "08:12",
@@ -3194,7 +3194,8 @@
       },
       "shareId": null,
       "nlogExtras": null,
-      "_parsedV3": true
+      "_parsedV3": true,
+      "roastWeightGrams": 70
     },
     {
       "id": "r3521761",
