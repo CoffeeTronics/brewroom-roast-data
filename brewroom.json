@@ -6289,7 +6289,7 @@
       "date": "2026-12-06T20:21",
       "logNumber": 162,
       "dir": "roasts/0162",
-      "beanId": null,
+      "beanId": "b780505774",
       "profileId": "p3547502",
       "files": [
         "log0162.klog"
@@ -6307,8 +6307,8 @@
         "rorDescentEnd": "11:42",
         "devPercent": 21.7
       },
-      "rating": null,
-      "notes": "",
+      "rating": 4,
+      "notes": "Cupping: More pronounced acidity at coolest temp\nEspresso: Gentlest acidity; best balanced; cocoa on finish' my favorite as espresso",
       "tag": "",
       "unit": "C",
       "roastLength": "11:21",
@@ -9370,7 +9370,8 @@
       },
       "shareId": null,
       "nlogExtras": null,
-      "_parsedV3": true
+      "_parsedV3": true,
+      "roastWeightGrams": 70
     },
     {
       "id": "r9195650",
