@@ -3201,7 +3201,7 @@
       "date": "2026-12-06T19:57",
       "logNumber": 161,
       "dir": "roasts/0161",
-      "beanId": null,
+      "beanId": "b780505774",
       "profileId": "p3521761",
       "files": [
         "log0161.klog"
@@ -3220,7 +3220,7 @@
         "devPercent": 24.5
       },
       "rating": null,
-      "notes": "",
+      "notes": "Espresso: Pulled approx 2:1 ratio (35.5:18g) 55 sec. Brightest of the 3 roasts this day, may need 2.25:1 ratio; better cocoa than A; nutty finish",
       "tag": "",
       "unit": "C",
       "roastLength": "09:52",
@@ -6282,7 +6282,8 @@
       },
       "shareId": null,
       "nlogExtras": null,
-      "_parsedV3": true
+      "_parsedV3": true,
+      "roastWeightGrams": 70
     },
     {
       "id": "r3547502",
