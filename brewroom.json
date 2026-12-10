@@ -9498,7 +9498,7 @@
         "devPercent": 14.4
       },
       "rating": null,
-      "notes": "",
+      "notes": "Experimenting with holding drying phase constant across 4 different roast profiles with drying phase ending at about 134C @2:05. Keeping the end temperature constant at 218C.\nThe two variables we are experimenting on are Maillard phase time, and Development phase time. This affects the slope of each of those phases.\nThe 2 extremes for Maillard phase are 5:10 and 6:20.\nThe 2 extremes for Development phase are 1:30 and 2:25.\nThis yields 4 roasts: \nA- Maillard (M) 5:10, Development (D) 1:30\nB- M 5:10, D 2:25\nC- M 6:20, D 1:30\nD- M 6:20, D 2:25\nRoast B (this one) with a short Maillard (steep slope) and long Development (shallow slope) was anticipated to potentially result in some \"bounce\", although the log doesnt seem to reflect this.",
       "tag": "",
       "unit": "C",
       "roastLength": "10:44",
