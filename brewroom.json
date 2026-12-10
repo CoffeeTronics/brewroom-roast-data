@@ -3300,7 +3300,7 @@
       "date": "2026-12-10T20:55",
       "logNumber": 164,
       "dir": "roasts/0164",
-      "beanId": null,
+      "beanId": "b780505774",
       "profileId": "p1037771",
       "files": [
         "log0164.klog"
@@ -6381,7 +6381,8 @@
       },
       "shareId": null,
       "nlogExtras": null,
-      "_parsedV3": true
+      "_parsedV3": true,
+      "roastWeightGrams": 70
     },
     {
       "id": "r1404912",
